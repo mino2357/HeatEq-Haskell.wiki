@@ -67,11 +67,26 @@ timeDev u = R.computeUnboxedS $ zero R.++ R.extract (Z :. 2) (Z :.(nDiv-1)) ((ru
 
 ![Haddock002](https://github.com/mino2357/image/blob/master/haddock002.PNG)
 
+見ての通り，関数の説明の他に**型の情報**まで出力されているのに気付くでしょう．
 
+これがHaddockの基本的な使い方の例でした．
+
+また，気づかれた方がおられると思いますが，
+
+```
+    -- |
+    -- 補助関数（というよりメイン処理）．拡散方程式の差分法のメインの計算部分．
+    timeDevSub :: (Monad m) => Vector1dU -> m Vector1dU
+```
+
+whereで一つ奥にいった上記の関数についてはドキュメントが生成されていないことに気をつけましょう．
+オプションでこのような関数についてもドキュメント化出来るのかもしれませんが，まだ詳しいことは私は目を通していないので，
+知っている方がおられましたらご一報下さい．
 
 ## 更に進んだ使い方
 
 [Welcome to Haddock’s documentation!](http://haskell-haddock.readthedocs.io/en/latest/index.html)
 
 ### このWikiを書いたひと
+
 T.MINOMO
