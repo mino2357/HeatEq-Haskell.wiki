@@ -16,7 +16,7 @@ Haddockを使ってかっこいいドキュメントを作る準備は，コメ�
 
 例を紹介しましょう．函数定義の前に私はいつもコメントを書いていたのですが，その一行前に先程のコメントを付けるだけで準備は完了です．
 
-こんなふうに．
+こんなふうに（一部ですのみ掲載）．
 
 ```hs
 -- |
@@ -56,6 +56,16 @@ timeDev u = R.computeUnboxedS $ zero R.++ R.extract (Z :. 2) (Z :.(nDiv-1)) ((ru
 
 これで， `--odir` で指定されたディレクトリの中にHTMLファイルが自動的に出力されているはずです．
 見てみましょう．
+
+![Haddock003](https://github.com/mino2357/image/blob/master/haddock003.PNG)
+
+他にも次のようなページも出力されているのに気付くでしょう．
+
+![Haddock001](https://github.com/mino2357/image/blob/master/haddock001.PNG)
+
+その他に以下のページなど．
+
+![Haddock002](https://github.com/mino2357/image/blob/master/haddock002.PNG)
 
 
 
