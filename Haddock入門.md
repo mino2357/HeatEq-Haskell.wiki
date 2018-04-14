@@ -83,6 +83,8 @@ whereで一つ奥にいった上記の関数についてはドキュメントが
 オプションでこのような関数についてもドキュメント化出来るのかもしれませんが，まだ詳しいことは私は目を通していないので，
 知っている方がおられましたらご一報下さい．
 
+また，_stack.yaml_ に適切な記述すれば，ビルドと同時にドキュメントを生成することも可能です．
+
 ## 更に進んだ使い方
 
 [Welcome to Haddock’s documentation!](http://haskell-haddock.readthedocs.io/en/latest/index.html)
